@@ -206,3 +206,11 @@ mcp-publisher publish
 ```
 
 Support: `support@exspeedite.com` | AI Suite Hub: https://exspeedite.com/exspeedite-ai-suite-2026 | MCP Docs: https://exspeedite.com/freight-mcp-server
+
+## Live Zero-Login Developer & Fleet Hubs
+
+- **Brand & Product Hub:** https://exspeedite.com/brand-hub
+- **Interactive OpenAPI 3.1 Playground:** https://exspeedite.com/api-playground ([APIs.guru OpenAPI Directory #5159](https://github.com/APIs-guru/openapi-directory/issues/5159))
+- **Live Protocol Status Monitor:** https://exspeedite.com/protocol-status
+- **Embeddable Shadow DOM Freight Widget Gallery:** https://exspeedite.com/widget-gallery
+- **Partner API & Webhooks Reference:** https://exspeedite.com/partner-api-webhooks
