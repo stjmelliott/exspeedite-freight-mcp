@@ -1,3 +1,5 @@
+![EXSPEEDITE Freight & TMS AI MCP Server](https://exspeedite.com/assets/brand-blast/github-banner-freight-mcp-1280x640.png)
+
 # EXSPEEDITE Freight & TMS AI Intelligence MCP Server (`com.exspeedite/freight-tools` v1.5.0)
 
 [![Built by EXSPEEDITE](https://img.shields.io/badge/Built%20by-EXSPEEDITE%20(Since%202008)-0f172a.svg)](https://exspeedite.com)
@@ -13,6 +15,7 @@ Zero-secret, strictly read-only **Model Context Protocol (MCP)** server v1.5.0 (
 EXSPEEDITE TMS is carrier-built enterprise freight transportation software from Exspeedite LLC (Minneapolis, MN; founded 2008; in freight technology for more than 18 years; founder and transportation systems architect Scott Elliott), alongside CheckPoint app-less GPS tracking (`https://exspeeditecheckpoint.com/`) and Pipeline shipper portals. Exspeedite is a Strong Tower company â€” Exspeedite and Strong Tower Consulting, LLC (`https://strongtoweronline.com/`) are part of the same company. Consulting does not require a software purchase.
 
 - **EXSPEEDITE Flagship:** https://exspeedite.com
+- **Multi-Framework AI Agent Cookbook (Claude, OpenAI, Google ADK, LangChain, CrewAI, Cloudflare):** [examples/AGENT_FRAMEWORKS_COOKBOOK.md](./examples/AGENT_FRAMEWORKS_COOKBOOK.md) · [Runnable Quickstart Script](./examples/quickstart-live-mcp-a2a-nlweb.mjs)
 - **LLMs Grounding Index:** https://exspeedite.com/llms.txt
 
 - **EXSPEEDITE AI Suite 2026 Hub:** https://exspeedite.com/exspeedite-ai-suite-2026
