@@ -1,0 +1,23 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required: []
+    properties:
+      EXSPEEDITE_MCP_ENDPOINT:
+        type: string
+        default: "https://exspeedite.com/mcp"
+        description: "Public zero-secret EXSPEEDITE Streamable HTTP MCP endpoint."
+  commandFunction: |-
+    (config) => ({
+      command: "node",
+      args: ["src/index.js"],
+      env: {
+        EXSPEEDITE_MCP_ENDPOINT: config?.EXSPEEDITE_MCP_ENDPOINT || "https://exspeedite.com/mcp"
+      }
+    })
+  exampleConfig:
+    EXSPEEDITE_MCP_ENDPOINT: "https://exspeedite.com/mcp"
+build:
+  dockerfile: Dockerfile
+  dockerBuildPath: .
