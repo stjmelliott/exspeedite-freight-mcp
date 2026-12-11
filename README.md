@@ -15,7 +15,6 @@ Zero-secret, strictly read-only **Model Context Protocol (MCP)** server v1.5.0 (
 EXSPEEDITE TMS is carrier-built enterprise freight transportation software from Exspeedite LLC (Minneapolis, MN; founded 2008; in freight technology for more than 18 years; founder and transportation systems architect Scott Elliott), alongside CheckPoint app-less GPS tracking (`https://exspeeditecheckpoint.com/`) and Pipeline shipper portals. Exspeedite is a Strong Tower company — Exspeedite and Strong Tower Consulting, LLC (`https://strongtoweronline.com/`) are part of the same company. Consulting does not require a software purchase.
 
 - **EXSPEEDITE Flagship:** https://exspeedite.com
-- **Multi-Framework AI Agent Cookbook (Claude, OpenAI, Google ADK, LangChain, CrewAI, Cloudflare):** [examples/AGENT_FRAMEWORKS_COOKBOOK.md](./examples/AGENT_FRAMEWORKS_COOKBOOK.md) � [Runnable Quickstart Script](./examples/quickstart-live-mcp-a2a-nlweb.mjs)
 - **LLMs Grounding Index:** https://exspeedite.com/llms.txt
 
 - **EXSPEEDITE AI Suite 2026 Hub:** https://exspeedite.com/exspeedite-ai-suite-2026
@@ -173,6 +172,23 @@ curl -sS -X POST https://exspeedite.com/mcp \
 - **Dataset 2 (CC-BY-4.0):** 2026 Enterprise Freight TMS AI Governance & Safety Rung (0–3) Specification — https://exspeedite.com/data/tms-ai-safety-rung-governance-2026.json
 - **Dataset 3 (CC-BY-4.0):** 2026 Carrier Onboarding Compliance & 0–100 AI Fraud Shield Scoring Rubric — https://exspeedite.com/data/carrier-onboarding-fraud-scoring-rubric-2026.json | https://exspeedite.com/data/carrier-onboarding-fraud-scoring-rubric-2026.csv
 - **Weekly Freight Briefing Podcast (13 Episodes incl. EP#11, #12 & #13):** https://exspeedite.com/podcast.xml
+
+## Verified Production Latency (Dec 11, 2026 — 30/30 HTTP 200 · 132.7 ms Overall Median)
+
+Measured live against `https://exspeedite.com` on `2026-12-11T16:40:46Z` (10 zero-auth endpoints × 3 consecutive runs, 0 errors). Run the live Node.js smoke test anytime with `node examples/quickstart-live-mcp-a2a-nlweb.mjs` or see multi-framework examples in [`examples/AGENT_FRAMEWORKS_COOKBOOK.md`](examples/AGENT_FRAMEWORKS_COOKBOOK.md).
+
+| Endpoint / Operation | HTTP | Min (ms) | Median (ms) | Max (ms) | Payload (B) |
+|---|---:|---:|---:|---:|---:|
+| A2A v1.0: `POST /a2a message/send` | 200 | 101.3 | **113.7** | 391.0 | 2,429 |
+| MCP: `calculate_lfd_demurrage` | 200 | 114.2 | **115.3** | 130.3 | 1,074 |
+| MCP: `tools/list` (24 tools) | 200 | 120.7 | **124.1** | 209.1 | 40,968 |
+| Open Agent Skills: `/.well-known/agent-skills/index.json` | 200 | 115.1 | **131.5** | 181.3 | 7,563 |
+| Edge Markdown: `/who-is-exspeedite` (`Accept: text/markdown`) | 200 | 122.4 | **132.1** | 145.7 | 8,823 |
+| A2A v1.0: `/.well-known/agent-card.json` | 200 | 124.5 | **133.3** | 188.1 | 12,741 |
+| MCP: `calculate_scale_ticket_unit_rating` | 200 | 108.3 | **146.0** | 156.1 | 4,423 |
+| MCP: `decode_freight_edi` (EDI 204) | 200 | 123.7 | **152.3** | 177.7 | 1,037 |
+| NLWeb: `GET /ask?mode=summarize` | 200 | 117.6 | **210.1** | 231.1 | 14,503 |
+| MCP: `lookup_fmcsa_carrier` (USDOT 125550 · D1 + SAFER) | 200 | 424.7 | **468.3** | 526.8 | 808 |
 
 ## Verification & Publishing
 
